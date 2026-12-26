@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshya Studios — One Stop Solution for Creativity &amp; Digital Growth</title>
+  <meta
+    name="description"
+    content="Lakshya Studios — Video Production House, Photoshoots &amp; Video Shoots, Modelling Agency, Casting Agency, PR Agency, Website Software &amp; App Development, Branding, Branding Solutions, and Events Management."
+  />
+  <meta name="theme-color" content="#1f1c52" />
+  <link rel="icon" type="image/png" href="assets/logo-transparent.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500;600;700&family=Yellowtail&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Unified Animated Hero Color Theme Backdrop (flows seamlessly across entire site) -->
+  <div class="studio-theme-bg" id="studioThemeBg" aria-hidden="true">
+    <div class="theme-gradient-layer"></div>
+    <div class="theme-amber-orb orb-a"></div>
+    <div class="theme-amber-orb orb-b"></div>
+  </div>
+
+  <!-- Tactile film grain overlay (matching live Clefer surface) -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Subtle drifting ambient particles -->
+  <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Pinched-Waist Glassmorphic Header (Live Clefer Signature) -->
+  <header class="floating-header" id="siteHeader">
+    <div class="header-cluster">
+      <div class="ribbon-nav">
+        <a href="#hero" class="ribbon-brand" aria-label="Lakshya Studios Home">
+          <img src="assets/logo-transparent.png" alt="Lakshya Studios official logo" class="ribbon-logo" />
+        </a>
+
+        <!-- Sculptural pinched-waist crossing bridge (SVG hairline X) -->
+        <svg class="ribbon-waist" viewBox="0 0 88 52" width="88" height="52" fill="none" aria-hidden="true">
+          <path d="M0 1 C26 1, 34 26, 44 26 C54 26, 62 1, 88 1" stroke="rgba(227,227,219,0.28)" stroke-width="1"/>
+          <path d="M0 51 C26 51, 34 26, 44 26 C54 26, 62 51, 88 51" stroke="rgba(227,227,219,0.28)" stroke-width="1"/>
+        </svg>
+
+        <nav class="ribbon-links" aria-label="Primary navigation">
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#process" class="nav-link">Process</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+
+      <button class="glass-square menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Far Top-Right Utility Pair (Call + WhatsApp) -->
+    <div class="header-utils">
+      <a href="tel:+919876543210" class="glass-square" aria-label="Call Lakshya Studios">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a href="https://wa.me/919876543210?text=Hi%20Lakshya%20Studios%2C%20I%27d%20love%20to%20discuss%20a%20project!" target="_blank" rel="noopener" class="glass-square" aria-label="WhatsApp Lakshya Studios">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.2-3.52-8.41zM12.07 21.84a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.87 9.87 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.87-9.92 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#process" class="mobile-link">Process</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#contact" class="key-btn key-btn-accent key-btn-lg" style="margin-top: 16px;">Start a Project</a>
+      <div class="mobile-meta">
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="mailto:info@lakshaystudio.com">info@lakshaystudio.com</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Bottom-Center Waveform / Key-Ruler Scroll Progress (Live Clefer Signature) -->
+  <div class="waveform-ruler" id="waveformRuler" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero Section: Indigo + Grain + Warm Amber Corner Glow + Concentric Curved Resonance Lines -->
+    <section class="hero-section" id="hero">
+      <!-- Full-Viewport Edge-to-Edge Looping Hero Video -->
+      <video
+        class="hero-bg-video"
+        src="assets/hero-video.mp4"
+        poster="assets/posters/video-production-new.jpg"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-label="Lakshya Studios featured showreel"
+      ></video>
+      <!-- Cinematic contrast scrim so headline & buttons stay razor-sharp over moving video -->
+      <div class="hero-video-scrim" aria-hidden="true"></div>
+
+      <!-- Sweeping Concentric Vertical Resonance Lines -->
+      <svg class="hero-curves" viewBox="0 0 1440 900" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M90 0 V900" />
+        <path d="M165 0 V900" />
+        <path d="M240 0 V900" />
+        <path d="M315 0 V900" />
+        <path d="M390 0 V900" />
+        <path d="M880 0 C960 220, 1020 340, 1060 900" />
+        <path d="M950 0 C1030 220, 1090 360, 1130 900" />
+        <path d="M1020 0 C1105 220, 1165 380, 1205 900" />
+        <path d="M1090 0 C1180 220, 1245 400, 1280 900" />
+        <path d="M1165 0 C1255 220, 1320 420, 1355 900" />
+        <path d="M1245 0 C1330 230, 1390 440, 1425 900" />
+      </svg>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <h1 class="display-title blur-words">
+            <span class="bw">Every</span> <span class="bw">brand</span><br />
+            <span class="bw">begins</span> <span class="bw">with</span><br />
+            <span class="bw">a</span> <span class="script-accent bw">spark</span>
+          </h1>
+
+          <p class="hero-lead enter-fade" style="--d: 480ms;">
+            One stop solution for creativity &amp; digital growth. Lakshya Studios brings video production, photoshoots, modelling, casting, PR, software &amp; app development, branding, and events together under one roof.
+          </p>
+
+          <div class="hero-actions enter-fade" style="--d: 620ms;">
+            <a href="#contact" class="key-btn key-btn-gold key-btn-lg">Start a Project</a>
+            <a href="#services" class="key-btn key-btn-glass key-btn-lg">Explore 9 Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pinned Playing-Card Stack Services Showcase (Bottom-to-Top deal on scroll, no 9 boxes) -->
+    <section class="services-scroll-track" id="services">
+      <div class="services-sticky-frame">
+        <div class="container services-sticky-inner">
+          <div class="services-top-bar">
+            <h2 class="services-sticky-title">
+              Nine services, <em>one direction.</em>
+            </h2>
+            <div class="step-fraction" aria-live="polite">
+              <span id="fractionCurrent">1</span><span class="frac-sep"> / </span><span>9</span>
+            </div>
+          </div>
+
+          <!-- Playing-Card Stack Viewport (active sharp, next blurred peeking below) -->
+          <div class="deck-viewport" id="serviceDeck" aria-live="polite"></div>
+
+          <!-- Slim Progress Bar -->
+          <div class="sticky-scroll-hint">
+            <span id="scrollHintText">Scroll to reveal next card (01 / 09)</span>
+            <div class="sticky-progress-track" aria-hidden="true">
+              <div class="sticky-progress-fill" id="stickyProgressFill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Manifesto Interstitial (Echoing Clefer's quiet center pause) -->
+    <section class="section manifesto-section">
+      <div class="container manifesto-inner reveal-up">
+        <p class="manifesto-quote blur-words">
+          <span class="bw">The</span> <span class="bw">most</span> <span class="bw">memorable</span> <span class="bw">brands</span> <span class="bw">are</span> <span class="bw">built</span> <span class="bw">where</span> <em class="bw">craft,</em> <span class="bw">story,</span> <span class="bw">and</span> <span class="bw">technology</span> <span class="bw">move</span> <span class="bw">as</span> <span class="script-accent bw">one</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-heading blur-words">
+            <span class="bw">How</span> <span class="bw">ideas</span><br />
+            <em class="bw">take</em> <em class="bw">shape.</em>
+          </h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal-up">
+            <span class="process-num">01</span>
+            <h3>Discover &amp; Concept</h3>
+            <p>We align on your brand vision, target audience, creative direction, and goals before production begins.</p>
+          </article>
+
+          <article class="process-card reveal-up">
+            <span class="process-num">02</span>
+            <h3>Shoot &amp; Produce</h3>
+            <p>Video production, photography, talent casting, and event execution handled end-to-end by our in-house crew.</p>
+          </article>
+
+          <article class="process-card reveal-up">
+            <span class="process-num">03</span>
+            <h3>Design &amp; Develop</h3>
+            <p>Websites, custom software, mobile apps, and cohesive brand identity systems crafted with precision.</p>
+          </article>
+
+          <article class="process-card reveal-up">
+            <span class="process-num">04</span>
+            <h3>Launch &amp; Grow</h3>
+            <p>PR coverage, media visibility, digital rollouts, and ongoing support that keep your momentum strong.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion (Matching Clefer's DisclosureTriangle FAQ section) -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-head reveal-up">
+          <h2 class="section-heading blur-words">
+            <span class="bw">Questions,</span><br />
+            <em class="bw">answered.</em>
+          </h2>
+          <p class="section-lead">
+            Everything you need to know before starting a production, shoot, campaign, or digital project with Lakshya Studios.
+          </p>
+        </div>
+
+        <div class="faq-list reveal-up" id="faqList">
+          <details class="faq-item" open>
+            <summary>
+              <span>What makes Lakshya Studios a one-stop studio?</span>
+              <i aria-hidden="true"></i>
+            </summary>
+            <p>We bring 9 creative and digital verticals under one roof — from Video Production, Photoshoots, Modelling, and Casting to PR, Websites, Software &amp; Apps, Branding, Branding Solutions, and Events — so your entire campaign speaks one cohesive voice.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Can I book a single service or a complete brand package?</span>
+              <i aria-hidden="true"></i>
+            </summary>
+            <p>Yes. You can engage us for a standalone shoot, website, PR push, or casting requirement — or bundle multiple services into a unified concept-to-launch package managed directly by our team.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>How do I start a project or request a quote?</span>
+              <i aria-hidden="true"></i>
+            </summary>
+            <p>Fill out the brief form below or tap WhatsApp / Call directly. Your details open straight in WhatsApp with Lakshya Studios so we can align on scope, schedule, and deliverables right away.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Do you handle talent sourcing and modelling portfolios?</span>
+              <i aria-hidden="true"></i>
+            </summary>
+            <p>Yes. Both our Modelling Agency and Casting Agency handle representation, portfolio shoots, grooming, auditions, artist coordination, and placement for ads, films, ramp shows, and brand campaigns.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Do you support ongoing software &amp; website maintenance?</span>
+              <i aria-hidden="true"></i>
+            </summary>
+            <p>Absolutely. Our Website, Software &amp; App Development team provides Annual Maintenance Contracts (AMC), cloud integrations, automation, and performance support long after launch.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal-up">
+          <h2 class="section-heading blur-words">
+            <span class="bw">Let's</span> <span class="bw">create</span><br />
+            <em class="bw">something</em> <span class="script-accent bw">iconic</span>
+          </h2>
+          <p class="section-lead">
+            Ready to produce your next film, shoot, talent campaign, website, or brand identity? Connect directly with Lakshya Studios.
+          </p>
+
+          <div class="director-block">
+            <div class="director-row">
+              <span class="director-monogram" aria-hidden="true">LP</span>
+              <div>
+                <h3>Lakshya Palliwar</h3>
+                <p>Director — Lakshya Studios</p>
+              </div>
+            </div>
+
+            <div class="contact-list">
+              <a href="tel:+919876543210" class="contact-item">
+                <span>Call / WhatsApp</span>
+                <strong>+91 98765 43210</strong>
+              </a>
+              <a href="mailto:info@lakshaystudio.com" class="contact-item">
+                <span>Email</span>
+                <strong>info@lakshaystudio.com</strong>
+              </a>
+              <a href="https://www.lakshaystudio.com" target="_blank" rel="noopener" class="contact-item">
+                <span>Website</span>
+                <strong>www.lakshaystudio.com</strong>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-quick">
+            <a href="https://wa.me/919876543210?text=Hi%20Lakshya%20Studios%2C%20I%27d%20love%20to%20discuss%20a%20project!" target="_blank" rel="noopener" class="key-btn key-btn-gold">Chat on WhatsApp</a>
+            <a href="tel:+919876543210" class="key-btn key-btn-ghost">Call Studio</a>
+          </div>
+        </div>
+
+        <form class="brief-form reveal-up" id="contactForm" novalidate>
+          <div class="form-head">
+            <h3>Start a brief</h3>
+            <p>Your inquiry opens directly in WhatsApp with all details pre-filled.</p>
+          </div>
+
+          <div class="form-grid-two">
+            <label class="field">
+              <span>Full Name *</span>
+              <input type="text" name="name" id="nameInput" autocomplete="name" placeholder="e.g. Rohan Sharma" required />
+            </label>
+            <label class="field">
+              <span>Phone / WhatsApp *</span>
+              <input type="tel" name="phone" id="phoneInput" autocomplete="tel" placeholder="+91 98765 43210" required />
+            </label>
+          </div>
+
+          <div class="form-grid-two">
+            <label class="field">
+              <span>Email Address</span>
+              <input type="email" name="email" id="emailInput" autocomplete="email" placeholder="you@company.com" />
+            </label>
+            <label class="field">
+              <span>Service Needed *</span>
+              <select name="service" id="serviceSelect" required>
+                <option value="Video Production House">1. Video Production House</option>
+                <option value="Photoshoots & Video Shoots">2. Photoshoots &amp; Video Shoots</option>
+                <option value="Modelling Agency">3. Modelling Agency</option>
+                <option value="Casting Agency">4. Casting Agency</option>
+                <option value="PR Agency">5. PR Agency</option>
+                <option value="Website, Software & App Development">6. Website, Software &amp; App Development</option>
+                <option value="Branding">7. Branding</option>
+                <option value="Branding Solutions">8. Branding Solutions</option>
+                <option value="Events Management">9. Events Management</option>
+                <option value="Complete 360° Studio Package">Complete 360° Studio Package</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Project Details *</span>
+            <textarea name="message" id="messageInput" rows="4" placeholder="Share your goals, timeline, or campaign idea..." required></textarea>
+          </label>
+
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+          <button type="submit" class="key-btn key-btn-accent key-btn-lg key-btn-full">Send Brief via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer echoing Clefer's "Keep the spark alive" -->
+  <footer class="site-footer">
+    <div class="container pre-footer reveal-up">
+      <p class="pre-footer-title">Keep the spark <span class="script-accent">alive</span></p>
+      <div class="pre-footer-actions">
+        <a href="https://wa.me/919876543210?text=Hi%20Lakshya%20Studios%2C%20I%20would%20like%20to%20start%20a%20project!" target="_blank" rel="noopener" class="key-btn key-btn-gold">Start on WhatsApp</a>
+        <a href="mailto:info@lakshaystudio.com" class="key-btn key-btn-ghost">Email Director</a>
+      </div>
+    </div>
+
+    <div class="container footer-layout">
+      <div class="footer-brand">
+        <a href="#hero" aria-label="Lakshya Studios Home">
+          <img src="assets/logo-transparent.png" alt="Lakshya Studios official logo" class="footer-logo-img" />
+        </a>
+        <p class="footer-note">One stop solution for creativity &amp; digital growth. Your vision, our creativity, lasting impact.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Priority Services</h4>
+        <ul id="footerServiceLinks"></ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>Lakshya Palliwar — Director</li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:info@lakshaystudio.com">info@lakshaystudio.com</a></li>
+          <li><a href="https://www.lakshaystudio.com" target="_blank" rel="noopener">www.lakshaystudio.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Lakshya Studios. All rights reserved.</span>
+      <span>Your Brand — Our Design</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Full poster viewer">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close viewer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-nav" id="lightboxPrev" aria-label="Previous poster">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="assets/posters/video-production-new.jpg" alt="Lakshya Studios service poster" />
+        <figcaption>
+          <strong id="lightboxTitle"></strong>
+          <span id="lightboxSub"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav" id="lightboxNext" aria-label="Next poster">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
